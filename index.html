@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Esquininha</title>
+    <style>
+        /* Variáveis de cores */
+        :root {
+            --cor-fundo: #faf8f5;
+            --cor-primaria: #1a1a1a; /* Escurecido para combinar com o logo */
+            --cor-destaque: #d35400;
+            --cor-texto: #333333;
+            --cor-linha: #e0e0e0;
+        }
+
+        /* Estilos base / Mobile-first */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Novo cabeçalho branco para integrar bem o logótipo */
+        header {
+            background-color: white;
+            text-align: center;
+            padding: 30px 20px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-bottom: 2px solid var(--cor-linha);
+        }
+
+        .logo {
+            max-width: 180px; /* Tamanho ajustado para telemóveis */
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.2rem;
+            color: var(--cor-primaria);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 25px 20px;
+        }
+
+        /* Estilos das categorias */
+        .categoria {
+            margin-bottom: 35px;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .categoria h2 {
+            color: var(--cor-destaque);
+            font-size: 1.3rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--cor-linha);
+            text-transform: uppercase;
+        }
+
+        /* Estilos dos itens do menu */
+        .item-menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px dashed var(--cor-linha);
+        }
+
+        .item-menu:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .nome-item {
+            font-size: 1.05rem;
+            font-weight: 500;
+            line-height: 1.4;
+            padding-right: 15px;
+        }
+
+        .preco-item {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--cor-primaria);
+            white-space: nowrap;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            margin-top: 10px;
+            padding: 20px;
+            font-size: 0.85rem;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- A imagem do logótipo foi adicionada aqui -->
+        <img src="image_771cbd.jpeg" alt="Logotipo Café Esquininha Coimbra" class="logo">
+        <h1>Menu</h1>
+    </header>
+
+    <div class="container">
+        
+        <!-- Categoria: Bebidas à pressão -->
+        <section class="categoria">
+            <h2>Bebidas à Pressão</h2>
+            
+            <div class="item-menu">
+                <span class="nome-item">Fino 20cl</span>
+                <span class="preco-item">1.30€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Príncipe / Túlipa 30cl</span>
+                <span class="preco-item">1.70€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Caneca 40cl</span>
+                <span class="preco-item">2.40€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Bandida do Pomar 40cl</span>
+                <span class="preco-item">2.40€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Vinho Frisante (Copo)</span>
+                <span class="preco-item">1.40€</span>
+            </div>
+        </section>
+
+        <!-- Categoria: Cervejas de garrafa -->
+        <section class="categoria">
+            <h2>Cervejas de Garrafa</h2>
+            
+            <div class="item-menu">
+                <span class="nome-item">Média Sagres / Super Bock</span>
+                <span class="preco-item">1.60€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Mini Sagres / Super Bock</span>
+                <span class="preco-item">1.60€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Heineken</span>
+                <span class="preco-item">1.50€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Heineken Sem Álcool</span>
+                <span class="preco-item">1.60€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Média Preta Stout</span>
+                <span class="preco-item">1.60€</span>
+            </div>
+        </section>
+
+        <!-- Categoria: Sumos / Bebidas sem álcool -->
+        <section class="categoria">
+            <h2>Sumos & Sem Álcool</h2>
+            
+            <div class="item-menu">
+                <span class="nome-item">Bebidas de Lata / Compal</span>
+                <span class="preco-item">1.80€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Coca-Cola</span>
+                <span class="preco-item">2.00€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Água das Pedras Sabores</span>
+                <span class="preco-item">1.80€</span>
+            </div>
+            <div class="item-menu">
+                <span class="nome-item">Água Castello / Pedras</span>
+                <span class="preco-item">1.50€</span>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Por favor, faça o seu pedido ao balcão.</p>
+    </footer>
+
+</body>
+</html>
